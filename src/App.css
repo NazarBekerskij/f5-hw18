@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 15px;
+  font-family: Arial, sans-serif;
+  background: #faf7f2;
+  color: #222;
+}
+
+.notes-app {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 25px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+}
+
+.notes-app h1 {
+  color: #222;
+  text-align: center;
+}
+
+.notes-app form {
+  display: flex;
+  gap: 10px;
+}
+
+.notes-app input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.notes-app button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #527d3e;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.notes-app ul {
+  padding: 0;
+  list-style: none;
+}
+
+.notes-app li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.notes-app li p {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.notes-app {
+  background: #fff;
+  color: #222;
+}
+
+.notes-app h1,
+.notes-app h2,
+.notes-app p {
+  color: #222;
+}
+
+.notes-app input {
+  background: #fff;
+  color: #222;
+}
+
+.notes-app input::placeholder {
+  color: #666;
+}
+
+.notes-app button {
+  background: #365c28;
+  color: #fff;
+}
